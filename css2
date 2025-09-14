@@ -1,0 +1,121 @@
+.html {
+    scroll-behavior: smooth;
+}
+
+.head {
+    margin: 0px;
+}
+
+header {
+    color: #7f5af0;
+    text-shadow: 0 0 25px #7f5af0;
+    font-size: 1.0rem;
+    background-color: black;
+    letter-spacing: 1px;
+    text-indent: -30px;
+}
+
+.header2 {
+    text-align: right;
+}
+
+body {
+    background: linear-gradient(135deg, #1b0030, #090921);
+    color: #fff;
+    line-height: 1.5;
+    margin: 0px 0px;
+    border: 0px;
+}
+
+.home {
+    margin-right: 100px;
+}
+
+.about {
+    margin-right: 100px;
+}
+
+.brhv {
+    margin-top: 50px;
+
+}
+
+.p1 {
+    color: #7f5af0;
+    text-shadow: 0 0 25px #7f5af0;
+    font: size 1.1em;
+    text-align: center;
+    font-size: 35px;
+    margin: 100px;
+
+    word-spacing: -2px;
+}
+
+.my-btn {
+    color: #7f5af0;
+    text-shadow: 0 0 25px #7f5af0;
+    color: rgb(0, 0, 0);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: all 0.4s ease;
+}
+
+.my-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0px 0px 20pxs;
+}
+
+.contact {
+    padding: 80px 50px;
+    background: #1a1a1a;
+    text-align: center;
+}
+
+.contact h2 {
+    color: #7f5af0;
+    text-shadow: 0 0 25px #7f5af0;
+    margin-bottom: 20px;
+}
+
+.contact form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+}
+
+.contact button {
+    color: #7f5af0;
+    text-shadow: 0 0 25px #7f5af0;
+    color: #000;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact button:hover {
+    background: #fff;
+    color: #7f5af0;
+    text-shadow: 0 0 25px #7f5af0;
+}
+
+.search {
+    margin-left: 550px;
+    color: #7f5af0;
+    text-shadow: 0 0 25px #7f5af0;
+}
